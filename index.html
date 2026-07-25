@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ Accordion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="wrap">
+  <h1 class="page-title">Frequently asked questions</h1>
+
+  <div class="faq" id="faq">
+
+    <div class="faq-item">
+      <h3 class="faq-heading">
+        <button class="faq-trigger" id="trigger-1" aria-expanded="true" aria-controls="panel-1">
+          <span>What is this component?</span>
+          <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>
+        </button>
+      </h3>
+      <div class="faq-panel is-open" id="panel-1" role="region" aria-labelledby="trigger-1">
+        <div class="faq-panel-inner">
+          <p>A collapsible question-and-answer list, built with plain HTML, CSS and JavaScript — no framework or dependency required.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <h3 class="faq-heading">
+        <button class="faq-trigger" id="trigger-2" aria-expanded="false" aria-controls="panel-2">
+          <span>Can more than one answer stay open at once?</span>
+          <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>
+        </button>
+      </h3>
+      <div class="faq-panel" id="panel-2" role="region" aria-labelledby="trigger-2">
+        <div class="faq-panel-inner">
+          <p>Yes. Each item toggles independently — opening one does not close another.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <h3 class="faq-heading">
+        <button class="faq-trigger" id="trigger-3" aria-expanded="false" aria-controls="panel-3">
+          <span>Is it keyboard accessible?</span>
+          <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>
+        </button>
+      </h3>
+      <div class="faq-panel" id="panel-3" role="region" aria-labelledby="trigger-3">
+        <div class="faq-panel-inner">
+          <p>Each question is a real <code>&lt;button&gt;</code>, so Tab, Enter and Space work without extra script. Focus is always visible.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
